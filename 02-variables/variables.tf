@@ -13,22 +13,23 @@ variable "ec2_tags" {
   type    = map
   default = { Name = "roboshop-sample"
   Environment = "dev"
-  Terraform = "true"
+  Terraform = "true"  
   Project = "Roboshop"
   Component = "sample"
   }
-variable "cidr" {
+}
+  variable "cidr" {
   type = list
-  default = "["0.0.0.0/0"]"
-}
+  default = ["0.0.0.0/0"]
+  }   
     
-variable "from_port" {
+  variable "from_port" {
   type = "number"
   default = "0"
-}
-variable "in_port" {
+  }
+  variable "in_port" {
   type = "number"
   default = "0"
-}
+  }
 
-}
+
